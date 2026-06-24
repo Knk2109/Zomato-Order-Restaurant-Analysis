@@ -1,0 +1,6 @@
+city,no_of_restaurants,total_orders,total_revenue,avg_customer_rating,revenue_per_restaurant,orders_per_restaurant
+Mumbai,115,3384,3505818.25,2.98,30485.38,29.43
+Bangalore,109,3300,3434894.36,3.01,31512.79,30.28
+Delhi,93,2857,2954099.45,3.02,31764.51,30.72
+Kolkata,92,2732,2839920.88,3.00,30868.71,29.70
+Chennai,91,2727,2839153.70,3.01,31199.49,29.97
